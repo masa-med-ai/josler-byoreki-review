@@ -1,0 +1,12 @@
+{
+  "name": "josler-byoreki-review",
+  "interface": { "displayName": "J-OSLER 病歴要約 添削" },
+  "plugins": [
+    {
+      "name": "josler-byoreki-review",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Education & Research"
+    }
+  ]
+}
