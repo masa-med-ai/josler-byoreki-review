@@ -20,7 +20,7 @@
 masa-med-ai/josler-byoreki-review
 ```
 
-このリポジトリを zip にして「プラグインをアップロード」から入れてもよい。
+マーケットプレイスが使えない場合は、[導入ガイド](https://www.med-ai-lounge.com/okjd8gl53m)からプラグインの zip をダウンロードし、「プラグイン」→「追加」→「プラグインをアップロード」で入れる。
 
 ### Claude Code
 
