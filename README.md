@@ -35,14 +35,17 @@ masa-med-ai/josler-byoreki-review
 /plugin install josler-byoreki-review@josler-byoreki-review
 ```
 
-### Codex（ChatGPT デスクトップアプリの Codex / Codex CLI）
+### ChatGPT デスクトップアプリ
+
+左端の「プラグイン」アイコン →「追加」→「マーケットプレイスを追加」で、ソースに `masa-med-ai/josler-byoreki-review` を入力して追加する。「個人用」タブに出てくる「J-OSLER 病歴要約 添削」の右の「＋」を押してインストールする。
+
+### Codex CLI
 
 ```
 codex plugin marketplace add masa-med-ai/josler-byoreki-review
 codex plugin add josler-byoreki-review@josler-byoreki-review
 ```
 
-追加後に ChatGPT アプリを再起動する。
 
 ## 使い方
 
